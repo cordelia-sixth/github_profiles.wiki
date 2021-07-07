@@ -1,0 +1,6 @@
+自分のgithubページの情報を取得する
+
+profileに表示するもの
+repo数
+follower
+follow
